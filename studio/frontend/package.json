@@ -136,7 +136,7 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.4.0",
     "postcss": "^8.5.28",
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.1.8",
     "rolldown": "1.0.3",
     "typescript": "7.0.2",
     "typescript-eslint": "^8.55.0",
